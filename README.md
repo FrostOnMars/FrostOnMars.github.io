@@ -5,7 +5,7 @@
 The home base for my portfolio and the experiments I build while learning and
 playing with code.
 
-**[Visit the site → frostonmars.github.io](https://frostonmars.github.io/)**
+**[Visit the site → mikaylamartin.me](https://mikaylamartin.me/)**
 
 I'm Mikayla, an IT professional and developer who likes making complicated
 things a little simpler. This site is where finished work lives next to
@@ -15,20 +15,20 @@ works in progress, so it's always a little under construction, on purpose.
 
 ### Portfolio
 
-The [home page](https://frostonmars.github.io/) introduces me and links to
+The [home page](https://mikaylamartin.me/) introduces me and links to
 the things I've made. It has a hand-built light and dark theme; the dark one
 comes with a quiet, starry night sky.
 
 ### Squires of Linux
 
-[Medieval text adventures](https://frostonmars.github.io/Squires.html) that
+[Medieval text adventures](https://mikaylamartin.me/Squires.html) that
 teach kids aged 8–10 real Linux commands in a simulated, browser-based
 terminal. I first built them for my son.
 
-- **[The Market Thief](https://frostonmars.github.io/market-thief.html):**
+- **[The Market Thief](https://mikaylamartin.me/market-thief.html):**
   track a thief through the market using `ls`, `cd`, `cat`, `pwd`, `mkdir`,
   `mv`, and `ls -a`.
-- **[Bird of the Belltower](https://frostonmars.github.io/bird-of-the-belltower.html):**
+- **[Bird of the Belltower](https://mikaylamartin.me/bird-of-the-belltower.html):**
   rescue a mischievous bird and ring the tournament bell with `grep`,
   `chmod +x`, and `./script.sh`.
 
